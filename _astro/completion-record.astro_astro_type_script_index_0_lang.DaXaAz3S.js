@@ -1,0 +1,1 @@
+import"./workshop.D74tcUKJ.js";document.querySelector(`[data-print]`)?.addEventListener(`click`,()=>window.print());

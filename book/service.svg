@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Service</title>
+<desc id="desc">Strengthen others through faithful service.</desc>
+<circle cx="64" cy="64" r="58" fill="#BE6049"/>
+
+<path d="M64 72 44 54c-11-10-1-27 12-20 4 2 7 6 8 10 1-4 4-8 8-10 13-7 23 10 12 20z" fill="#FFFFFF"/>
+<path d="M27 84c13-7 22-7 37 3M101 84c-13-7-22-7-37 3" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<path d="M36 94c18 8 38 8 56 0" fill="none" stroke="#173653" stroke-width="5" stroke-linecap="round"/>
+
+</svg>

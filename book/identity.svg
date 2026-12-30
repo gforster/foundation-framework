@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Identity</title>
+<desc id="desc">Know God, His Word, the Gospel, and Christian belief.</desc>
+<circle cx="64" cy="64" r="58" fill="#2E8782"/>
+
+<path d="M64 24c-18 0-32 14-32 32 0 13 7 24 18 29M64 35c-12 0-21 9-21 21 0 9 5 16 12 19M64 46c-6 0-10 4-10 10 0 5 3 9 8 10M64 24c18 0 32 14 32 32 0 13-7 24-18 29M64 35c12 0 21 9 21 21 0 9-5 16-12 19M64 46c6 0 10 4 10 10 0 5-3 9-8 10" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+<path d="M64 68v30M55 81h18" stroke="#D99C1D" stroke-width="5" stroke-linecap="round"/>
+
+</svg>
