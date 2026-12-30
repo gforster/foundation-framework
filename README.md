@@ -1,3 +1,35 @@
+# Foundation Framework website
+
+Live: https://gforster.github.io/foundation-framework/
+
+## Paperback introduction
+
+The homepage introduces the book-based program: Apprentice is Level One;
+Pathfinder and Vanguard are planned. The four pillar icons, cover, Building
+illustration, introduction handout, and interest sheet match the current book
+and church materials. The Building sample is the complete four-page chapter
+from physical PDF pages 142–145 (printed pages 124–127).
+
+The paperback was submitted to KDP by the author on 30 December 2026. When
+approved, replace the publication-status paragraph with the verified Amazon
+listing link. Do not imply availability before approval.
+
+The earlier online workshop is retained as a clearly labeled prototype. Its
+sample challenges are not the book's current requirements.
+
+## Development and deployment
+
+`npm ci`, `ASTRO_TELEMETRY_DISABLED=1 npm run check`,
+`ASTRO_TELEMETRY_DISABLED=1 npm run build`, and `npm run verify:build`.
+Push main to run the existing GitHub Pages deployment. All site paths honor
+Astro BASE_URL. No forms, analytics, or backend were added.
+
+For a future subdomain such as foundation.gabrielforster.com, configure the
+custom domain in GitHub Pages and DNS, then use root base `/` and the new
+origin. No domain configuration was changed for this release.
+
+## Previous prototype documentation
+
 # Foundation Framework · v0.1
 
 [Live website](https://gforster.github.io/foundation-framework/) · [GitHub repository](https://github.com/gforster/foundation-framework)
