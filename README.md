@@ -21,14 +21,16 @@ sample challenges are not the book's current requirements.
 
 `npm ci`, `ASTRO_TELEMETRY_DISABLED=1 npm run check`,
 `ASTRO_TELEMETRY_DISABLED=1 npm run build`, and `npm run verify:build`.
-Push main to run the existing GitHub Pages deployment. All site paths honor
+Push main to validate the source. Run `scripts/publish-pages.sh` to publish
+the checked static output to `gh-pages`; GitHub Pages serves that branch at `/`.
+This avoids relying on an Actions runner for the Astro build. All site paths honor
 Astro BASE_URL. No forms, analytics, or backend were added.
 
 For a future subdomain such as foundation.gabrielforster.com, configure the
 custom domain in GitHub Pages and DNS, then use root base `/` and the new
 origin. No domain configuration was changed for this release.
 
-## Previous prototype documentation
+## Historical prototype documentation (deployment notes below are superseded)
 
 # Foundation Framework · v0.1
 
